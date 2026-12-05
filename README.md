@@ -12,6 +12,12 @@ LVGL benchmark 实测（拍屏画面）：
 
 ![LVGL benchmark](asset_for_README/LVGL的benchmark.jpg)
 
+完整跑分过程：[LVGL的benchmark全程.mp4](asset_for_README/LVGL的benchmark全程.mp4)（31 MB，下载后播放）
+
+## 音频演示
+
+蓝牙音乐与有线音乐对比：[蓝牙音乐和有线音乐.mp4](asset_for_README/蓝牙音乐和有线音乐.mp4)（24 MB，下载后播放）
+
 ## 已知问题
 
 - 当前天线布置导致阻抗匹配有问题。
