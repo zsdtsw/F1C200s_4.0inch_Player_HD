@@ -33,6 +33,7 @@
 - LCD_RST > PE5
 - LCD_PWM > PE6
 - RGB666 > PDx
+- 备注 > MOSI/SCLK/CS 仅 ST7701S 初始化用，DXWY 屏不需要 SPI 初始化，这组引脚在该屏下不配置
 
 
 
